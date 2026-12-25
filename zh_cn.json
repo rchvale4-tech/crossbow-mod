@@ -1,0 +1,14 @@
+{
+  "key.category.autoreloadcrossbow.category": "弩自动装填",
+  "key.autoreloadcrossbow.toggle_auto_reload": "开关自动装填功能",
+  "autoreloadcrossbow.enabled": "[弩自动装填] 已启用自动装填",
+  "autoreloadcrossbow.disabled": "[弩自动装填] 已禁用自动装填",
+  "key.autoreloadcrossbow.toggle_attack_key_shoot": "开关攻击键发射弩",
+  "autoreloadcrossbow.attack_key_shoot.enabled": "[弩自动装填] 已启用攻击键发射弩",
+  "autoreloadcrossbow.attack_key_shoot.disabled": "[弩自动装填] 已禁用攻击键发射弩",
+  "config.autoreloadcrossbow.enabled": "已启用",
+  "config.autoreloadcrossbow.can_use_attack_key_to_shoot_crossbow": "可以使用攻击键射击弩",
+  "text.autoconfig.autoreloadcrossbow.title": "弩自动装填",
+  "text.autoconfig.autoreloadcrossbow.option.enabledAutoReload": "已启用",
+  "text.autoconfig.autoreloadcrossbow.option.enabledAttackKeyShoot": "可以使用攻击键射击弩"
+}
